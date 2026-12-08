@@ -30,5 +30,7 @@ if (/^[0-9A-F]{12}$/.test(code)) {
     }
   });
 } else {
-  document.getElementById('description').textContent = 'Peça à pessoa que criou a dupla o link completo do convite.';
+  document.getElementById('description').textContent = new URL(location.href).searchParams.has('instalar')
+    ? 'Baixe a versão atual para instalar por cima do MCIDT.'
+    : 'Peça à pessoa que criou a dupla o link completo do convite.';
 }
